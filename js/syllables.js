@@ -31,8 +31,7 @@
     return {
       syllables: syllables,
       tsek: count(TSEK, text),
-      shad: count(SHAD, text),
-      characters: Array.from(text.replace(/\s/g, "")).length
+      shad: count(SHAD, text)
     };
   }
 

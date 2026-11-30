@@ -21,7 +21,6 @@
     el("unit").textContent = i18n.t(n === 1 ? "result.unit.one" : "result.unit.other");
     el("stat-tsek").textContent = i18n.num(last ? last.tsek : 0);
     el("stat-shad").textContent = i18n.num(last ? last.shad : 0);
-    el("stat-chars").textContent = i18n.num(last ? last.characters : 0);
 
     var message = { empty: "result.empty", "no-text": "result.noText", "no-tibetan": "result.noTibetan" }[state];
     el("message").textContent = message ? i18n.t(message) : "";

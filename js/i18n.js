@@ -31,7 +31,6 @@
       "result.noTibetan": "There are no Tibetan syllables in this text.",
       "stat.tsek": "Tsek",
       "stat.shad": "Shad",
-      "stat.chars": "Characters",
       "foot.source": "Source on GitHub",
       "noscript": "The tools need JavaScript turned on."
     },
@@ -62,7 +61,6 @@
       "result.noTibetan": "ཡི་གེ་འདིའི་ནང་བོད་ཡིག་གི་ཚེག་བར་མི་འདུག",
       "stat.tsek": "ཚེག",
       "stat.shad": "ཤད།",
-      "stat.chars": "ཡིག་འབྲུ།",
       "foot.source": "GitHub ཐོག་གི་འབྱུང་ཁུངས།",
       "noscript": "ལག་ཆ་བེད་སྤྱོད་བྱེད་པར་ JavaScript དགོས།"
     }
