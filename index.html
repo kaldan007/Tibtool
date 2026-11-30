@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TibTool · Tibetan text tools</title>
+  <meta name="description" content="TibTool is a tool to handle Tibetan text, with a syllable counter that splits at every tsek and shad.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e8dfc8'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' fill='%23c2381c'%3E%E0%BC%84%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Bevan&family=Archivo+Narrow:wght@400;500;600&family=Noto+Serif+Tibetan:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js"></script>
+</head>
+<body data-doc="home.doc">
+  <header class="site-head">
+    <div class="container">
+      <a class="wordmark" href="./" aria-label="TibTool home" lang="en">TibTool</a>
+      <div class="lang-switch" role="group" aria-label="Language / སྐད་ཡིག">
+        <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="bo" lang="bo" aria-pressed="false">བོད་ཡིག</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">
+          <span class="fit" lang="en">TibTool</span>
+          <span class="line-accent" data-i18n="home.tagline">Tibetan text tools</span>
+        </h1>
+        <p class="lead" data-i18n="home.lead">TibTool is a tool to handle Tibetan text, right in your browser.</p>
+        <div class="actions">
+          <a class="btn" href="syllable-counter.html" data-i18n="home.cta">Open the syllable counter</a>
+        </div>
+      </section>
+
+      <section class="tools" aria-labelledby="tools-title">
+        <div class="section-head">
+          <h2 id="tools-title" data-i18n="home.tools">Tools</h2>
+        </div>
+        <ul class="tool-grid">
+          <li class="tool-card">
+            <span class="glyph" aria-hidden="true">ཀ་ཁ།</span>
+            <h3 data-i18n="tool.syllable.name">Syllable counter</h3>
+            <p data-i18n="tool.syllable.desc">Count the syllables in a Tibetan text, split at every tsek and shad.</p>
+            <a href="syllable-counter.html" data-i18n="tool.open">Open the tool</a>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="container">
+      <span lang="en">TibTool</span>. <a href="https://github.com/kaldan007/Tibtool" data-i18n="foot.source">Source on GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>

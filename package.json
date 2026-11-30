@@ -1,0 +1,7 @@
+{
+  "name": "tibtool",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/syllables.test.js"
+  }
+}
